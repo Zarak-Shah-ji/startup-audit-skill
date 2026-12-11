@@ -1,0 +1,10 @@
+# other people's data and your settings: never commit these
+startup-audit/config.json
+startup-audit/audits.json
+startup-audit/optout.json
+startup-audit/followers.json
+startup-audit/last-run.md
+startup-audit/cards/
+*.png
+__pycache__/
+.DS_Store

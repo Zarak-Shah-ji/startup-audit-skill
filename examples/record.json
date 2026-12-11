@@ -1,0 +1,20 @@
+{
+ "name": "Acme Notes",
+ "url": "https://acmenotes.example",
+ "source": "x",
+ "source_link": "https://x.com/janedoe/status/1234567890123456789",
+ "where": "in your launch post on X",
+ "founder": "Jane Doe",
+ "x_handles": ["@janedoe"],
+ "email": "jane@acmenotes.example",
+ "email_source": "acmenotes.example/about",
+ "findings": [
+  {"title": "Verification email arrives late",
+   "issue": "The confirm email took about 4 minutes to arrive, and the page after sign-up didn't say to check the inbox or wait.",
+   "fix": "Add a 'Check your inbox' screen with a resend button that unlocks after 30 seconds."},
+  {"title": "Empty first screen",
+   "issue": "After sign-up the dashboard is blank, with no hint of what to do first.",
+   "fix": "Show one sample note, or a single 'Create your first note' button in the middle of the page."}
+ ],
+ "x_reply": "Tried it: sign-up was quick, but the confirm email took ~4 min and the page didn't say to wait. A 'check your inbox' screen with a resend button would save a few drop-offs."
+}

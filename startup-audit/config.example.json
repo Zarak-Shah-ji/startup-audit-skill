@@ -1,0 +1,19 @@
+{
+ "signup_inbox": "you@agentmail.to",
+ "from_address": "you@gmail.com",
+ "from_name": "Your Name",
+ "x_handle": "your_x_handle",
+ "outro": "Nothing to sell, just notes. I build AI agents and share what they find on X:",
+ "send_mode": "draft",
+ "ramp": [5, 10, 15],
+ "max_per_day": 15,
+ "max_bounce_rate": 0.05,
+ "smtp_host": "smtp.gmail.com",
+ "smtp_port": 465,
+ "imap_host": "imap.gmail.com",
+ "imap_port": 993,
+ "drafts_folder": "[Gmail]/Drafts",
+ "sent_folder": "[Gmail]/Sent Mail",
+ "logo": "",
+ "data_dir": ""
+}

@@ -1,0 +1,18 @@
+To: jane@acmenotes.example
+Subject: 2 things I noticed trying Acme Notes
+
+Hi Jane,
+
+I saw Acme Notes in your launch post on X and had my AI agent sign up and go through it the way a new user would. It ran into 2 things worth a look:
+
+1. Verification email arrives late
+The confirm email took about 4 minutes to arrive, and the page after sign-up didn't say to check the inbox or wait.
+Fix: Add a 'Check your inbox' screen with a resend button that unlocks after 30 seconds.
+
+2. Empty first screen
+After sign-up the dashboard is blank, with no hint of what to do first.
+Fix: Show one sample note, or a single 'Create your first note' button in the middle of the page.
+
+Nothing to sell, just notes. I build AI agents and share what they find on X: https://x.com/sambuilds
+
+Sam Builder
